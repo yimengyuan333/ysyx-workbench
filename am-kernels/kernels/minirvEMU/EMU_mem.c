@@ -210,7 +210,7 @@ void inst_cycle(void){
 
 		if(funct3 == 0b000){
 			if(imm == 1){          // ebreak：约定为程序结束
-				halted = 1;        // 置位，跳出取指循环并判定结果
+				halted = 1;        // 置位，跳出取指循环并判定结果  
 			}
 		}
 		break;
