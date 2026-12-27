@@ -6,7 +6,7 @@
 #include <stdbool.h>
 #include <am.h>				//它声明了io_write
 #include <klib-macros.h>   	//定义了io_write
-
+//这是一个测试注释
 //这是一个简单的宏拓展，相当于logisim的分线器（？用于从指令中取位
 #define GET_BITS(v, hi, lo)  (((v) >> (lo)) & ((1u << ((hi) - (lo) + 1)) - 1))
 
